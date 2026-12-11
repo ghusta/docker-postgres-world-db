@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.18.0 (2026-12-11)
+Replace docker-healthcheck by pg_isready in `HEALTHCHECK`.  
+See https://www.postgresql.org/docs/current/app-pg-isready.html
+
 ## 2.17.0 (2026-11-21)
 Upgrade to PostgreSQL 19.0.  
 See https://www.postgresql.org/about/news/postgresql-19-released-3449/
