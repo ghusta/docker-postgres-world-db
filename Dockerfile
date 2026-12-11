@@ -17,4 +17,10 @@ RUN chmod +x /usr/local/bin/docker-healthcheck
 
 USER postgres
 
-HEALTHCHECK CMD ["docker-healthcheck"]
+# Use explicitly default values for interval, timeout, etc. (https://docs.docker.com/reference/dockerfile/#healthcheck)
+HEALTHCHECK --interval=30s \
+    --timeout=30s \
+    --start-period=0s \
+    --start-interval=5s \
+    --retries=3 \
+    CMD ["docker-healthcheck"]
